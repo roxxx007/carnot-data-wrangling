@@ -50,4 +50,4 @@ The pipeline prioritizes:
    Temperature and rainfall look plausible – no extreme anomalies found.
 
 ## ✅ Overall Verdict
-The data is **usable** after the above cleaning and flagging steps. Even a small dataset can hide schema inconsistencies and business‑rule violations – a validation‑first approach is essential before any reporting or modeling.
+The data is **usable** after the above cleaning and flagging steps. Even a small dataset can hide schema inconsistencies and business‑rule violations.
